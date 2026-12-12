@@ -322,7 +322,7 @@ wheels = [
 
 [[package]]
 name = "blaxel"
-version = "0.4.31"
+version = "0.4.32"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
@@ -337,9 +337,9 @@ dependencies = [
     { name = "tomli" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a5/3b/8b2e7e77ba22ed9d98c48d9c7ae3a55cd695bd1ce5df9c14c876acef5dde/blaxel-0.4.31.tar.gz", hash = "sha256:cb83d71bd0df489c5f0a16f7cb594480425aa0669b814e46354c58a04f9157d2", size = 735037, upload-time = "2026-12-11T00:18:31.769Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/97/ec/9cfde0389fa60e3685a7c590c4edbd68b91dd3bf4d40d1258d005ae63b5a/blaxel-0.4.32.tar.gz", hash = "sha256:4ad37369e638c08ef73ae9e20fcac0e49b9e091df4e26c723e90ecea639ed54f", size = 757355, upload-time = "2026-12-12T02:22:29.076Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e5/ca/1f278e6314c9ce5e0dfa539c90f4d36985eba50e28d582494ce2e657fc47/blaxel-0.4.31-py3-none-any.whl", hash = "sha256:6b9d1aebb2961dc4171d4b0919180ffb54d4e4aa82fbb8cc789ef9e0fdd9e5ab", size = 979160, upload-time = "2026-12-11T00:18:30.311Z" },
+    { url = "https://files.pythonhosted.org/packages/0f/71/5e9a5826dbf499e1f354ec9fd094a7767911c02274baeb1a1fb4ab6601fc/blaxel-0.4.32-py3-none-any.whl", hash = "sha256:113c0c983147939f44335a3841d030bc65dcc0acfac4226d5680d23713ac142b", size = 989358, upload-time = "2026-12-12T02:22:27.69Z" },
 ]
 
 [package.optional-dependencies]
@@ -3260,7 +3260,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "asgi-correlation-id", specifier = ">=4.3.4" },
-    { name = "blaxel", extras = ["googleadk", "telemetry"], specifier = "==0.4.31" },
+    { name = "blaxel", extras = ["googleadk", "telemetry"], specifier = "==0.4.32" },
     { name = "fastapi", extras = ["standard"], specifier = ">=0.115.12" },
     { name = "rich", specifier = ">=13.9.4" },
     { name = "slack-sdk", specifier = ">=3.31.0" },
